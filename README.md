@@ -36,6 +36,10 @@ The website is a prototype. The WhatsApp assistant described above is the propos
 - `implementation/` (website code)
 - `screenshots/` (website screenshots)
 
+## Project Demo Video
+Watch the implementation and project explanation video here:
+[Hunar Sakhi – Project Explanation Video](https://github.com/bhanusrikongara1222-cyber/hunar-sakhi/raw/main/hunar-sakhi-demo.mp4.mp4)
+
 ## Author
 
 Kongara Bhanu Sri, BBA (HR), Siddhartha Degree College for Women (Affiliated to Osmania University)
